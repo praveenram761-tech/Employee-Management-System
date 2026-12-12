@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>EMPLOYEES DETAILS</h1>
+    <button onclick="details(event)" type="button"> Get Details</button>
+
+    <table class="table">
+        <thead class="th">
+            <tr class="tr">
+                <td class="te">Id</td>
+                <td class="te">Name</td>
+                <td class="te">Email</td>
+                <td class="te">Department</td>
+                <td class="te">designation</td>
+                <td class="te">Date of Joining</td>
+                <td class="te">Age</td>
+                <td class="te">Salary</td>
+                <td class="te">Edit</td>
+                <td class="te">Delete</td>
+            </tr>
+        </thead>
+        <tbody id="employeeTable">
+
+        </tbody>
+    </table>
+    <p id="msg"></p>
+<script src="script.js"></script>    
+</body>
+</html>

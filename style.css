@@ -1,0 +1,175 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #f5f7fa);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #333;
+}
+
+/* Main container */
+.container {
+    max-width: 550px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    color: #173b70;
+    font-size: 28px;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+/* Form heading */
+h2 {
+    color: #2c3e50;
+    font-size: 21px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e3eaf5;
+    padding-bottom: 10px;
+}
+
+/* Form labels */
+label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #34495e;
+}
+
+/* Input fields */
+input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5e0;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: #fbfcfe;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Input focus effect */
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.25);
+    background-color: #ffffff;
+}
+
+/* Submit button */
+button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    background: linear-gradient(90deg, #1e40af, #2563eb);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+/* Button hover effect */
+button:hover {
+    background: linear-gradient(90deg, #1d4ed8, #3b82f6);
+    transform: translateY(-2px);
+}
+
+/* Button click effect */
+button:active {
+    transform: translateY(0);
+}
+
+/* Success and error message */
+#message {
+    margin-top: 18px;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+#msg {
+    margin-top: 18px;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+
+
+
+#employeeTable{
+    border: 1px solid;
+    text-align: center;
+}
+.table{
+    position: relative;
+    top: 35px;
+    width: 90%; 
+    margin: 0 auto; 
+    border-collapse: collapse; 
+    background-color: white; 
+    text-align: center;
+    border-radius: 10px;
+
+}
+.th , .te{
+    border: 1px solid #ccc; 
+    padding: 10px 12px; 
+    text-align: center; 
+    white-space: nowrap;
+}
+
+th { 
+    background-color: #2d63e2; 
+    color: white; 
+    padding: 12px; 
+}
+ /* Alternate row colors */ 
+tbody tr:nth-child(even) { 
+    background-color: #f2f6fc; 
+} /* Hover effect */ 
+tbody tr:hover { 
+    background-color: #dce9ff; 
+}
+/* Responsive design for mobile */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+}
